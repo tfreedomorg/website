@@ -1,5 +1,5 @@
 ---
 layout: redirect
 permalink: /forum/
-redirect: https://tfreedom.boards.net/
+redirect: https://forum.tfreedom.org/
 ---
